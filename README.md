@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Mounir 👋
 
-<!--
-**chefDossier/chefDossier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer and entrepreneur in **Douala, Cameroon**. I take a product from the idea to production: design, code, server, launch. I build tools that hold up for the people who use them, on the phones and the networks they really have.
 
-Here are some ideas to get you started:
+**What I'm working on**
+- **Yutys**: a home-cooked meal platform connecting home cooks, customers and couriers, with an in-app wallet and real-time orders (Next.js, Django REST, PostgreSQL, Channels, Docker).
+- **Open source**: contributing to [Passerelle](https://github.com/nativia-co/passerelle), one open source API for mobile money in Africa.
+- **Client websites**: 7 sites delivered for schools, NGOs and businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack**
+Next.js · React · TypeScript · Tailwind CSS · Django / Django REST · Node.js · PostgreSQL · Docker · GitHub Actions
+
+**Find me**
+[Portfolio](https://chefdossier-portfolio.vercel.app/) · [LinkedIn](LIEN-LINKEDIN)
+
+<sub>Je parle français et anglais. Open to freelance projects and collaborations.</sub>
