@@ -1,3 +1,5 @@
+<a href="https://chefdossier-portfolio.vercel.app/"><img src="assets/banner.png" alt="Mounir, développeur full-stack et entrepreneur à Douala : du besoin à la mise en ligne." width="100%"></a>
+
 ### Hi, I'm Mounir 👋
 
 Full-stack developer and entrepreneur in **Douala, Cameroon**. I take a product from the idea to production: design, code, server, launch. I build tools that hold up for the people who use them, on the phones and the networks they really have.
